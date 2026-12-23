@@ -89,17 +89,16 @@ export const PROJECTS: readonly Project[] = [
   {
     id: 'piko',
     title: 'Piko',
-    category: 'Web app · MVP',
-    // From the project's README and docs/ARCHITECTURE.md: Phase 1 (foundation)
-    // is done; the five tools are still marked "soon" in its registry
+    category: 'Web app · Browser tools',
+    // From the live site (14 tools at /tools) and the private repo
     description:
-      'Free browser tools for everyday tasks: resize, compress and convert images, make QR codes, count words. Nothing is uploaded. MVP in progress.',
+      'Privacy-first toolbox of 14 everyday tools (image, text, colour and developer converters and generators) plus written guides. Everything runs in the browser; nothing is uploaded.',
     pathLabel: 'piko / home',
     image: '/assets/images/piko.webp',
     imageAlt: 'Piko home page with the tool search and an image resizer preview',
     tags: ['Next.js', 'React', 'TypeScript', 'Tailwind'],
-    // Private repository; no public production URL yet
-    link: null,
+    // Live site; the repository is private, so it isn't linked
+    link: { href: 'https://piko-self.vercel.app/', label: 'Open Piko' },
   },
 ];
 
