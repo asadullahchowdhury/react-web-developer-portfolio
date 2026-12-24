@@ -100,6 +100,20 @@ export const PROJECTS: readonly Project[] = [
     // Live site; the repository is private, so it isn't linked
     link: { href: 'https://piko-self.vercel.app/', label: 'Open Piko' },
   },
+  {
+    id: 'auren',
+    title: 'AUREN',
+    category: 'E-commerce · Multi-vendor SaaS',
+    // From the private repo. Not deployed: payments, couriers and text messages are test versions
+    description:
+      'Store builder and marketplace for sellers in Bangladesh: three shop designs, cash-on-delivery orders, stock, refunds and seller plans, in English and Bangla. Working demo, not live yet.',
+    pathLabel: 'auren / marketplace',
+    image: '/assets/images/auren.webp',
+    imageAlt: 'AUREN marketplace front page with four shop doors',
+    tags: ['Laravel', 'Next.js', 'TypeScript', 'MySQL'],
+    // Private repository and no public deployment yet
+    link: null,
+  },
 ];
 
 /**
