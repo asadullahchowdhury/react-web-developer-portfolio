@@ -10,7 +10,7 @@ import ProjectCard from './ProjectCard';
 import { useWorkScroll } from './useWorkScroll';
 
 const TITLE = { lead: "Products I've built", trail: 'end to end.' };
-const LEAD = 'From database schema to deployed interface. Each one shipped and used by real teams.';
+const LEAD = 'From database schema to deployed interface. Designed and built from start to finish.';
 const LEAD_MOBILE = 'From database schema to deployed interface.';
 
 const hud = `${chapterLabel('projects')} — Selected work`;
