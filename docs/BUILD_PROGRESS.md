@@ -119,12 +119,13 @@
 | Piko live update | ☑ | Requested by another Claude session working on Piko. Verified against the live site https://piko-self.vercel.app (14 tools listed at /tools, Guides in the nav) and the repo (Motion, Vitest). The card is no longer an MVP: category "Web app · Browser tools", the 14-tool description, a link to the live site (the private repo isn't linked), and a new screenshot of the live home page (1280 × 800 WebP). It stays last in the list, where the newest projects are added. |
 | Project 07: AUREN | ☑ | Owner asked to add it. Facts from the private repo (README, docs, the running demo): multi-vendor store builder and marketplace for Bangladesh; Laravel 13 API, two Next.js 16 apps, MySQL; three shop designs, cash-on-delivery orders, stock, refunds, seller plans, staff area; English and Bangla. Payments, couriers and text messages are test versions and nothing is deployed, so the card says "Working demo, not live yet" and has no link. Screenshot: the marketplace front page in demo mode with fictional shops, 1440 × 900 → 1280 × 800 WebP, 64 KB. |
 | Work lead wording | ☑ | Owner approved: "Each one shipped and used by real teams." became "Designed and built from start to finish.", because AUREN is not live yet. |
+| Hotel Blue Castle live link + new screenshot | ☑ | The public website was redesigned and is deployed as a demo at https://hotel-blue-castle.vercel.app (sample data; booking and contact send nothing; no admin panel). The card links to it and has a new screenshot of the live home page: 1600 × 1000 in headless Chrome with the demo strip hidden, 1280 × 800 WebP, 100 KB. |
 | P1-7 Screenshot treatment | ☑ | Done with P0-4: images at saturate 0.85 / brightness 0.88, full colour + scale 1.03 on hover or keyboard focus (300 ms ease-lab, no scale with reduced motion), inner top shadow under the 34 px bar and a 1 px `rgba(255,255,255,0.06)` inner border. |
 
 ## Open items (content needed from Rahat)
 - Barberly: live site returned 404 (2026-11-11), so the card's link was removed on the owner's request. Send the new URL when it is back
 - AUREN: a public link if it is deployed (the repo is private)
-- Hotel Blue Castle: a public link if it is deployed (the repo is private); optionally an admin-panel screenshot instead of the website home page
+- Hotel Blue Castle: optionally an admin-panel screenshot instead of the website home page
 - CAFM: a clean screenshot with realistic demo data. The live one is an interim crop of the original with the client logo, company name and test entries blurred.
 - Optional: a dark-background About photo (4:5, ≥ 960 × 1200); the current studio photo is graded with a vignette for now
 - Portrait: supplied and in use. For a sharper hologram, a larger head-and-shoulders cut-out (≥ 1600 px tall, spec §14) would help; the current one is 447 × 558 and waist-length.
