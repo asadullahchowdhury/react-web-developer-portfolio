@@ -57,8 +57,8 @@ export const PROJECTS: readonly Project[] = [
     image: '/assets/images/hotel-blue-castle.webp',
     imageAlt: 'Hotel Blue Castle website home page',
     tags: ['Laravel', 'Vue.js', 'MySQL', 'Full-stack'],
-    // Private repository and no public deployment yet
-    link: null,
+    // Public website running on sample data (no admin panel, nothing is sent); the repo is private
+    link: { href: 'https://hotel-blue-castle.vercel.app/', label: 'Open Hotel Blue Castle demo' },
   },
   {
     id: 'innup',
