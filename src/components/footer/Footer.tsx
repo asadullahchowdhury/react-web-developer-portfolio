@@ -32,8 +32,9 @@ const WordmarkLetters = ({ text }: { text: string }) =>
 
 /**
  * Footer (spec §21): © row + footer nav, then a giant decorative wordmark
- * cropped by the bottom of the page (aria-hidden). Its letters rise into
- * place with a 30 ms stagger when the footer enters view.
+ * (aria-hidden). It is sized in container units so the letters span exactly the
+ * content column (font size = 100cqw / ink width in em) and is shown whole.
+ * Its letters rise into place with a 30 ms stagger when the footer enters view.
  */
 const Footer = () => {
   const year = new Date().getFullYear();
@@ -105,20 +106,22 @@ const Footer = () => {
         ref={wordmark}
         aria-hidden="true"
         data-pointer-glow
-        className="pointer-events-none select-none overflow-hidden px-5 md:px-12 xl:px-16"
+        className="pointer-events-none mx-auto max-w-[1440px] select-none overflow-hidden px-5 pb-6 md:px-12 md:pb-8 xl:px-16"
       >
-        <p
-          data-wordmark-line
-          className="-mb-[0.22em] whitespace-nowrap text-[76px] font-medium leading-none tracking-[-0.06em] md:hidden"
-        >
-          <WordmarkLetters text="Rahat" />
-        </p>
-        <p
-          data-wordmark-line
-          className="-mb-[0.22em] hidden whitespace-nowrap text-[clamp(96px,11.7vw,168px)] font-medium leading-none tracking-[-0.06em] md:block"
-        >
-          <WordmarkLetters text={SITE.name} />
-        </p>
+        <div className="[container-type:inline-size]">
+          <p
+            data-wordmark-line
+            className="-ml-[0.078em] whitespace-nowrap text-[39.5cqw] font-medium leading-[1.15] tracking-[-0.06em] md:hidden"
+          >
+            <WordmarkLetters text="Rahat" />
+          </p>
+          <p
+            data-wordmark-line
+            className="-ml-[0.078em] hidden whitespace-nowrap text-[13.05cqw] font-medium leading-[1.15] tracking-[-0.06em] md:block"
+          >
+            <WordmarkLetters text={SITE.name} />
+          </p>
+        </div>
       </div>
     </footer>
   );
